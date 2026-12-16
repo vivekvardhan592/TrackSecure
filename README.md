@@ -593,11 +593,6 @@ Potential areas for future development:
 
 ---
 
-## License
-
-Specify the project's license before public distribution.
-
----
 
 **TrackSecure – Intelligent Fleet Tracking & Management Platform**
 
