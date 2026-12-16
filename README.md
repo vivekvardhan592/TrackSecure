@@ -397,6 +397,54 @@ flowchart LR
 The actual queue names, exchanges, routing keys, retry policies, and consumer responsibilities should be documented once verified.
 
 ---
+## Project Structure
+
+TrackSecure follows a modular project structure, separating frontend application modules from backend services and business logic.
+
+### Backend Structure
+
+```text
+Backend/
+│
+├── config/              # Application and service configuration
+├── controllers/         # Request handling and business logic
+├── models/              # Database models and schemas
+├── routes/              # REST API route definitions
+├── utils/               # Shared utility functions
+├── workers/             # Background processing
+│
+├── server.js            # Backend entry point
+├── package.json         # Dependencies and scripts
+└── package-lock.json
+```
+
+### Frontend Structure
+
+```text
+Frontend/
+│
+├── DriversPage/         # Driver management
+├── Login/               # Authentication interface
+├── TrackingMap/         # Live vehicle tracking and map visualization
+├── TripReports/         # Trip reports and reporting interface
+├── Trips/               # Trip management
+├── VehiclesPage/        # Vehicle management
+├── alerts/              # Alerts interface
+├── dashboard/           # Main dashboard
+├── global/              # Shared application components
+├── maintenance/         # Vehicle maintenance module
+└── settings/            # Application settings
+```
+
+### Architectural Organization
+
+**Backend:** Organized using a controller-model-route architecture, with separate configuration, utility, and worker modules.
+
+**Frontend:** Organized around functional application modules, separating vehicle management, driver management, tracking, trips, reports, alerts, maintenance, and settings.
+
+This modular organization helps maintain separation of concerns and makes individual application features easier to develop and maintain.
+
+*Note: Directory names and descriptions reflect the repository structure. Internal files and responsibilities should be verified against the implementation.*
 
 ## Getting Started
 
